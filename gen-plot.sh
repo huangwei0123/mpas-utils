@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -x
+
 #robinson platecarree hammer aitoff 3d
 #projection=mollweide
 #projection=hammer
