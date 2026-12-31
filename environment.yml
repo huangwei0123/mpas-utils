@@ -1,0 +1,14 @@
+# conda env create -f environment.yml
+# conda activate mpas-utils
+name: mpas-utils
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - xarray
+  - netcdf4
+  - matplotlib   # includes Qt, for the plot window
+  - cartopy      # robinson and platecarree projections
+  - metis        # gpmetis, for create-hierarchy.sh
