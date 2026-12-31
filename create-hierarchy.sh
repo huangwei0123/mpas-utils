@@ -6,7 +6,7 @@ numpart=256
 numnodes=16
 subgroup=16
 
-global_metis_graph_file="../data/x1.655362.graph.info"
+global_metis_graph_file="../MPAS-Model/data/x1.655362.graph.info"
 part_file=${global_metis_graph_file}.part.${numnodes}
 
 gpmetis ${global_metis_graph_file} ${numnodes}
